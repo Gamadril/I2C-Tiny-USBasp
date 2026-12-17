@@ -411,9 +411,11 @@ extern	void	usb_init ( void )
 	USB_INT_CONFIG |= USB_INT_CONFIG_SET;
 	USB_INT_ENABLE |= (1 << USB_INT_ENABLE_BIT);
 #ifdef	USBTINY_USB_OK_LED
+	SET(USBTINY_USB_OK_LED);	// LED off (active low)
 	OUTPUT(USBTINY_USB_OK_LED);
 #endif
 #ifdef	USBTINY_USB_TX_LED
+	SET(USBTINY_USB_TX_LED);	// LED off (active low)
 	OUTPUT(USBTINY_USB_TX_LED);
 #endif
 #ifdef	USBTINY_DMINUS_PULLUP

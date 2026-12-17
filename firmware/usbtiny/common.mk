@@ -64,7 +64,7 @@ int.o:		$(USBTINY)/int.S $(USBTINY)/def.h usbtiny.h
 usb.o:		$(USBTINY)/usb.c $(USBTINY)/def.h $(USBTINY)/usb.h usbtiny.h
 	$(COMPILE.c) $(USBTINY)/usb.c
 
-main.o:		$(USBTINY)/usb.h
+main.o:		$(USBTINY)/usb.h $(USBTINY)/def.h usbtiny.h
 
 %.ps:		%.sch $(UTIL)/sch2ps
 	$(UTIL)/sch2ps $<

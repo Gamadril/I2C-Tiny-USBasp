@@ -9,7 +9,8 @@
 USBTINY         = ./usbtiny
 TARGET_ARCH     = -DF_CPU=12000000 -mmcu=atmega8
 OBJECTS         = main.o
-FLASH_CMD       = avrdude -c usbasp -p atmega8 -U lfuse:w:0x9f:m -U hfuse:w:0xc9:m -U flash:w:firmware.hex
+FLASH_CMD       = avrdude -c usbasp -p atmega8 -U flash:w:firmware.hex
+FUSES_CMD       = avrdude -c usbasp -p atmega8 -U lfuse:w:0x9f:m -U hfuse:w:0xc9:m
 STACK           = 32
 FLASH           = 8192
 SRAM            = 1024
